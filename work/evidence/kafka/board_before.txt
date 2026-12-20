@@ -1,0 +1,23 @@
+ event_date |        category        | event_type  | events | revenue_ghs 
+------------+------------------------+-------------+--------+-------------
+ 2026-12-18 | Appliances             | view        |      5 |        0.00
+ 2026-12-18 | Fashion                | add_to_cart |      1 |        0.00
+ 2026-12-18 | Fashion                | view        |      2 |        0.00
+ 2026-12-18 | Groceries              | view        |      2 |        0.00
+ 2026-12-18 | Phones and Accessories | add_to_cart |      1 |        0.00
+ 2026-12-18 | Phones and Accessories | purchase    |      1 |     2458.68
+ 2026-12-18 | Phones and Accessories | view        |      1 |        0.00
+ 2026-12-19 | Appliances             | add_to_cart |    442 |        0.00
+ 2026-12-19 | Appliances             | purchase    |    115 |   616981.55
+ 2026-12-19 | Appliances             | view        |   2989 |        0.00
+ 2026-12-19 | Fashion                | add_to_cart |    464 |        0.00
+ 2026-12-19 | Fashion                | purchase    |     96 |    43885.55
+ 2026-12-19 | Fashion                | view        |   2964 |        0.00
+ 2026-12-19 | Groceries              | add_to_cart |    468 |        0.00
+ 2026-12-19 | Groceries              | purchase    |     93 |    24762.98
+ 2026-12-19 | Groceries              | view        |   2997 |        0.00
+ 2026-12-19 | Phones and Accessories | add_to_cart |    603 |        0.00
+ 2026-12-19 | Phones and Accessories | purchase    |    137 |   290169.40
+ 2026-12-19 | Phones and Accessories | view        |   3988 |        0.00
+(19 rows)
+

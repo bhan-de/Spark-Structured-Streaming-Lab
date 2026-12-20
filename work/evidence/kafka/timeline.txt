@@ -1,0 +1,5 @@
+23:45:17 arm crash inside the transaction (before file_log step)
+23:45:36 job dead: offsets/26 planned {p0:1182,p1:1127,p2:1083}, commits/25 last done
+23:46:06 restart same name (same checkpoint)
+23:53:53 replay start
+23:54:34 replay published

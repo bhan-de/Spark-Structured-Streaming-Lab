@@ -1,0 +1,7 @@
+ event_type  | events |  revenue   
+-------------+--------+------------
+ add_to_cart |   4058 |       0.00
+ purchase    |    880 | 1895954.49
+ view        |  26220 |       0.00
+(3 rows)
+

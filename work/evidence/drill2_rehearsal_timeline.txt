@@ -1,0 +1,22 @@
+Drill 2 rehearsal. Change asked: scoreboard per device as well as per category.
+23:26:39 step 3: clean stop requested
+23:26:45 job stopped (query_stopped in log)
+{"event": "query_stopped", "name": "events_v1", "at": "2026-12-19T23:26:41Z"}
+CREATE TABLE
+INSERT 0 56
+CREATE VIEW
+CREATE TABLE
+INSERT 0 1
+23:26:45 step 4: 020_scoreboard_v2.sql applied in one transaction
+              at               |    new_table     | events_at_rebuild |               last_batch                
+-------------------------------+------------------+-------------------+-----------------------------------------
+ 2026-12-19 23:26:45.940061+00 | kk.scoreboard_v2 |             10943 | 25031ecd-d537-446b-b9a4-cffc0abbfa99:49
+(1 row)
+
+    10943 |    10943 |  10943
+
+23:26:46 step 5: start NEW query events_v2 (new checkpoint) with KK_APPLY_SQL=011
+{"event": "query_started", "name": "events_v2", "query_id": "77e9c2ef-8b97-4153-946d-01fea633b42b", "run_id": "f9582233-12c4-43ea-b68f-331489335206", "trigger": "5 seconds", "max_files": "500", "source": "folder", "landing": "/opt/kloudkart/landing",
+{"event": "batch_committed", "batch_id": 0, "stream_id": "77e9c2ef-8b97-4153-946d-01fea633b42b", "files": 144, "rows_read": 11471, "inserted": 349, "replaced": 0, "duplicates": 11060, "quarantined": 62, "collect_s": 3.564, "total_s": 3.82, "at": "202
+{"event": "batch_committed", "batch_id": 1, "stream_id": "77e9c2ef-8b97-4153-946d-01fea633b42b", "files": 3, "rows_read": 189, "inserted": 189, "replaced": 0, "duplicates": 0, "quarantined": 0, "collect_s": 0.135, "total_s": 0.162, "at": "2026-12-19T
+23:27:26 step 7: old checkpoint moved to checkpoints/retired/events_v1

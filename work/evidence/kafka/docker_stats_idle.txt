@@ -1,0 +1,4 @@
+work-redpanda-1 0.66% 249.9MiB / 1.5GiB
+work-mailpit-1 0.00% 8.918MiB / 256MiB
+work-spark-1 3.46% 1.226GiB / 4GiB
+kloudkart_analytics 0.02% 332.2MiB / 15.71GiB

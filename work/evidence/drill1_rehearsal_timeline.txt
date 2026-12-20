@@ -1,0 +1,5 @@
+kill armed at 21:31:25.086
+job DEAD at 21:31:33
+offsets: 63  commits: 62
+restart (runbook s.6 step 4) at 21:32:38
+21:34:02 reconcile pending (after feed ends ~21:46)

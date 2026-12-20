@@ -1,0 +1,42 @@
+              t              |  sum  
+-----------------------------+-------
+ kk.scoreboard (old, frozen) | 10943
+ kk.scoreboard_v2            | 31158
+ kk.events                   | 31158
+(3 rows)
+
+              at               |    new_table     | events_at_rebuild |               last_batch                
+-------------------------------+------------------+-------------------+-----------------------------------------
+ 2026-12-19 23:26:45.940061+00 | kk.scoreboard_v2 |             10943 | 25031ecd-d537-446b-b9a4-cffc0abbfa99:49
+(1 row)
+
+              stream_id               | batches | inserted | dups  
+--------------------------------------+---------+----------+-------
+ 25031ecd-d537-446b-b9a4-cffc0abbfa99 |      50 |    10943 |   113
+ 77e9c2ef-8b97-4153-946d-01fea633b42b |     154 |    20215 | 11274
+(2 rows)
+
+        category        | views | cart_adds | purchases | revenue_ghs |          updated_at           
+------------------------+-------+-----------+-----------+-------------+-------------------------------
+ Groceries              |  6150 |       960 |       187 |    49151.76 | 2026-12-19 23:39:40.202109+00
+ Phones and Accessories |  7962 |      1231 |       276 |   594155.65 | 2026-12-19 23:39:40.202176+00
+ Fashion                |  5979 |       907 |       198 |    82778.00 | 2026-12-19 23:39:40.202079+00
+ Appliances             |  6105 |       957 |       218 |  1167410.40 | 2026-12-19 23:39:40.202058+00
+(4 rows)
+
+ category |   device   | event_type  | events 
+----------+------------+-------------+--------
+ Fashion  | android    | add_to_cart |    465
+ Fashion  | android    | purchase    |    101
+ Fashion  | android    | view        |   2998
+ Fashion  | desktop    | add_to_cart |    147
+ Fashion  | desktop    | purchase    |     27
+ Fashion  | desktop    | view        |    996
+ Fashion  | ios        | add_to_cart |    136
+ Fashion  | ios        | purchase    |     35
+ Fashion  | ios        | view        |    982
+ Fashion  | mobile_web | add_to_cart |    159
+ Fashion  | mobile_web | purchase    |     35
+ Fashion  | mobile_web | view        |   1003
+(12 rows)
+

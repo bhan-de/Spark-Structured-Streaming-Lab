@@ -1,0 +1,2 @@
+engine,step,asked_eps,flash_sale,achieved_eps,files,rows,minutes,lat_median_s,lat_p95_s,lat_max_s,files_measured,max_backlog_files,drain_s,never_applied,cpu_pct_median,cpu_pct_max,mem_mb_max,container,max_files_per_trigger,fresh_under_30s
+spark,10000,10000.0,False,10000.0,22284,1800065,3.0,28.68,39.83,42.88,22271,5062,18.9,0,196.9,204.3,2217,2 CPU / 4 GB (Spark container limits),5000,False

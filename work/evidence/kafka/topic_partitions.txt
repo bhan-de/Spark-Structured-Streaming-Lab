@@ -1,0 +1,4 @@
+PARTITION  LEADER  EPOCH  REPLICAS  LOG-START-OFFSET  HIGH-WATERMARK
+0          0       1      [0]       0                 7840
+1          0       1      [0]       0                 7904
+2          0       1      [0]       0                 7638

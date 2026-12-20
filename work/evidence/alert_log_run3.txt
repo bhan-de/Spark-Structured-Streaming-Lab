@@ -1,0 +1,10 @@
+ id |    at    |     alert     |  state   | lag_s |                                                               detail                                                               
+----+----------+---------------+----------+-------+------------------------------------------------------------------------------------------------------------------------------------
+  1 | 23:19:40 | FEED_SILENT   | FIRING   |     0 | no file has landed for over 300s: the storefront feed has stopped (owner: web team). Live numbers cannot be fresher than the feed.
+  2 | 23:19:50 | FEED_SILENT   | RESOLVED |     0 | files are landing again
+  3 | 23:23:31 | STALE_NUMBERS | FIRING   |  49.2 | oldest file not yet queryable has waited 49s (limit 30s); 17 file(s) waiting
+  4 | 23:24:31 | STALE_NUMBERS | REMINDER | 109.3 | oldest file not yet queryable has waited 109s (limit 30s); 37 file(s) waiting
+  5 | 23:25:31 | STALE_NUMBERS | REMINDER | 169.4 | oldest file not yet queryable has waited 169s (limit 30s); 57 file(s) waiting
+  6 | 23:26:11 | STALE_NUMBERS | RESOLVED |     0 | every landed file is queryable again (lag 0s)
+(6 rows)
+

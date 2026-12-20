@@ -1,0 +1,7 @@
+reminder test: clean stop at 23:22:40
+restart at 23:25:30
+2026-12-19T23:19:50Z [RESOLVED] Kloud Kart live numbers: FEED_SILENT | files are landing again
+2026-12-19T23:23:31Z [FIRING] Kloud Kart live numbers: STALE_NUMBERS | oldest file not yet queryable has waited 49s (limit 30s); 17 file(s) waiting
+2026-12-19T23:24:31Z [REMINDER] Kloud Kart live numbers: STALE_NUMBERS | oldest file not yet queryable has waited 109s (limit 30s); 37 file(s) waiting
+2026-12-19T23:25:31Z [REMINDER] Kloud Kart live numbers: STALE_NUMBERS | oldest file not yet queryable has waited 169s (limit 30s); 57 file(s) waiting
+2026-12-19T23:26:11Z [RESOLVED] Kloud Kart live numbers: STALE_NUMBERS | every landed file is queryable again (lag 0s)
